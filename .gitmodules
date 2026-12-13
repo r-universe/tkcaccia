@@ -11,6 +11,9 @@
 [submodule "clinical"]
 	path = clinical
 	url = https://github.com/tkcaccia/clinical
+[submodule "faissR"]
+	path = faissR
+	url = https://github.com/tkcaccia/faissr
 [submodule "fastPLS"]
 	path = fastPLS
 	url = https://github.com/tkcaccia/fastpls
